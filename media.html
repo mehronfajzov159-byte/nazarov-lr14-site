@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Медиа и интерактивные виджеты — Назаров Сино</title>
+    <meta name="description" content="Страница с динамическим контентом: встроенное учебное видео, интерактивная карта и форма обратной связи.">
+    <meta name="author" content="Назаров Сино, группа 27п">
+    <meta property="og:title" content="Медиа и виджеты — Назаров Сино">
+    <meta property="og:description" content="Демонстрация встраивания динамических виджетов на статический сайт.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115949183', 'ym');
+
+        ym(115949183, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/115949183" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+</head>
+<body>
+    <header>
+        <h1>Медиаконтент и интерактивные виджеты</h1>
+        <p>Динамические элементы внешних сервисов • Практическая работа № 15</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="media.html">Медиа и виджеты</a></li>
+            <li><a href="index.html#about">О проекте</a></li>
+            <li><a href="#footer">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section>
+            <h2>1. Учебное видео по веб-разработке</h2>
+            <p>Встроенный видеоплеер подгружается с внешнего видеохостинга через тег <b>iframe</b> и автоматически подстраивается под ширину экрана:</p>
+            <div class="video-box">
+                <iframe src="https://rutube.ru/play/embed/76368e08030250f970511637517a7a6a/" title="Учебное видео по HTML и CSS" allow="clipboard-write; autoplay" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>2. Интерактивная карта расположения (Тверь)</h2>
+            <p>Картографический виджет позволяет масштабировать схему города и просматривать объекты прямо внутри веб-страницы:</p>
+            <div class="map-box">
+                <iframe src="https://yandex.ru/map-widget/v1/?ll=35.911896%2C56.859611&z=13" title="Интерактивная карта Твери"></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. Встроенная форма обратной связи</h2>
+            <p>Интерактивная анкета для отправки сообщений посетителями сайта:</p>
+            <div class="form-box">
+                <iframe src="https://forms.yandex.ru/u/676c1b3e84227c0013d92f1a/?iframe=1" width="100%" height="420" style="border: 1px solid #cbd5e1; border-radius: 6px;" title="Форма обратной связи"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>© 2026 Назаров Сино, группа 27п • На сайте используется счётчик Яндекс Метрики для сбора обезличенной статистики посещений.</p>
+    </footer>
+</body>
+</html>

@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://mehronfajzov159-byte.github.io/nazarov-lr14-site/sitemap.xml
